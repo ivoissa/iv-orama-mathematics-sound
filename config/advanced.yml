@@ -1,0 +1,8 @@
+# Optional advanced config; use the fourth CLI parameter to override built-in defaults.
+rmsBlockSeconds: 0.1
+decayFloorDb: -35
+minimumDeclineDb: 10
+minimumRSquared: 0.85
+minimumPoints: 6
+peakThresholdDb: -40
+minimumSeparationBins: 5

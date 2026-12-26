@@ -1,0 +1,8 @@
+PASS Frappe: V0.1 base identical, RMS frames=300, decay lambda=0.418256757, R²=0.971531749
+PASS Frappe: FFT=8192, bins=[247, 36, 256, 273, 239], dominant=1447.450833 Hz
+PASS Frappe: FFT=16384, bins=[494, 73, 512, 546, 478], dominant=1447.547714 Hz
+PASS Frappe: FFT=32768, bins=[988, 145, 1024, 1092, 956], dominant=1447.614861 Hz
+PASS Continu: V0.1 base identical, RMS frames=400, decay lambda=0.517747777, R²=0.601356994
+PASS Continu: FFT=8192, bins=[158, 316, 170, 207, 191], dominant=927.905982 Hz
+PASS Continu: FFT=16384, bins=[317, 632, 341, 414, 382], dominant=927.864013 Hz
+PASS Continu: FFT=32768, bins=[633, 1264, 683, 678, 751], dominant=927.625976 Hz

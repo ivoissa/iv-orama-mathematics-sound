@@ -1,0 +1,8 @@
+PASS bol-frappe GOLDEN_RATIO: 1 references, observed=574.004129 cents, 999 exact-seed controls
+PASS bol-frappe FIBONACCI_CONSECUTIVE: 11 references, observed=462.835553 cents, 999 exact-seed controls
+PASS bol-frappe DISTINCT_PRIME_RATIOS: 21 references, observed=33.766391 cents, 999 exact-seed controls
+PASS bol-frappe symmetry=0.02906673, 999 exact-seed shuffles, zeta(2) tail and V0.2 report preserved
+PASS bol-continu GOLDEN_RATIO: 1 references, observed=486.873616 cents, 999 exact-seed controls
+PASS bol-continu FIBONACCI_CONSECUTIVE: 11 references, observed=298.648276 cents, 999 exact-seed controls
+PASS bol-continu DISTINCT_PRIME_RATIOS: 21 references, observed=36.804905 cents, 999 exact-seed controls
+PASS bol-continu symmetry=0.71764056, 999 exact-seed shuffles, zeta(2) tail and V0.2 report preserved

@@ -1,0 +1,6 @@
+# Strict flat YAML subset (integer keys only), no additional runtime dependency.
+fftSize: 16384
+hopSize: 8192
+peakCount: 5
+maxWavBytes: 33554432
+seed: 42

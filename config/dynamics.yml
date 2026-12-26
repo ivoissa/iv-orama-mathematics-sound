@@ -1,0 +1,16 @@
+higuchiMaxScale: 16
+ordinalDimension: 3
+ordinalTieTolerance: 1e-12
+recurrenceDimension: 3
+recurrenceLag: 1
+theilerWindow: 2
+recurrenceRadius: 0.1
+maxDynamicBlocks: 2000
+shuffleTrials: 199
+shuffleSeed: 113
+logisticBurnIn: 1000
+logisticIterations: 10000
+stftSize: 8192
+stftHop: 4096
+activePowerFloorDb: -40
+maxSpectralFrames: 4000

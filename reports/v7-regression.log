@@ -1,0 +1,4 @@
+PASS bol-frappe all analytical data unchanged and WAV hash matched
+PASS bol-continu all analytical data unchanged and WAV hash matched
+PASS bol-frappe-sensitivity all analytical data unchanged and WAV hash matched
+PASS bol-continu-sensitivity all analytical data unchanged and WAV hash matched

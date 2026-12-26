@@ -1,0 +1,7 @@
+# Experimental reference sets fixed before comparing data; no fitting to two WAVs.
+fibonacciMaxIndex: 12
+primeBound: 31
+controlTrials: 999
+controlSeed: 73
+symmetryMaxBlocks: 10000
+zetaTerms: 10000

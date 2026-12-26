@@ -1,0 +1,9 @@
+WARNING: ct.sym absent; Java 17 syntax/bytecode target only, Java 17 API linkage not verified.
+Compiled module core
+Compiled module math
+Compiled module acoustics
+Compiled module spectral
+Compiled module harmony
+Compiled module pattern
+Compiled module experiment
+Offline compilation successful: Java 17 bytecode target, 7 separate modules

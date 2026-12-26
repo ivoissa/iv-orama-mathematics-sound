@@ -1,0 +1,8 @@
+{
+"schemaVersion":1,"engineVersion":"0.1.0","source":"ORAMA-Bol-Tibetain-Frappe-IA.wav","sha256":"b3c50cfcaadc7d933daf6f86668e6b50a462f02efa6a08838408effadf68e10b",
+"sampleRateHz":48000,"channels":2,"frames":1440000,"durationSeconds":30.0,
+"peakDbfs":-24.97966079038953,"rmsDbfs":-51.389013325251,"fullScaleSampleCount":0,
+"config":{"fftSize":16384,"hopSize":8192,"peakCount":5,"maxWavBytes":33554432,"seedReserved":42},
+"spectrum":{"window":"periodic Hann","binWidthHz":2.9296875,"windowsPerChannel":174,"omittedTailFrames":6400,"zeroPadded":false,"totalNonDcPower":7.337065545148378E-6,"peaks":[{"bin":494,"frequencyHz":1447.265625,"fractionOfNonDcPower":0.4058177212096827},{"bin":73,"frequencyHz":213.8671875,"fractionOfNonDcPower":0.11071478403072},{"bin":512,"frequencyHz":1500.0,"fractionOfNonDcPower":0.0037221744678439628},{"bin":546,"frequencyHz":1599.609375,"fractionOfNonDcPower":0.0031722124097446646},{"bin":478,"frequencyHz":1400.390625,"fractionOfNonDcPower":0.001582133411992422}]},
+"osci":null,"osciStatus":"not implemented in 0.1.0"
+}

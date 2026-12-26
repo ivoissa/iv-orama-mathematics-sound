@@ -1,0 +1,8 @@
+{
+"schemaVersion":1,"engineVersion":"0.1.0","source":"ORAMA-Bol-Tibetain-Continu-IA.wav","sha256":"8088354b44c2ab6ff00351cfbfcd22d1485f65aa70fcbb8f3984628c8ce30b56",
+"sampleRateHz":48000,"channels":2,"frames":1920000,"durationSeconds":40.0,
+"peakDbfs":-19.659006977301107,"rmsDbfs":-33.33124917933083,"fullScaleSampleCount":0,
+"config":{"fftSize":16384,"hopSize":8192,"peakCount":5,"maxWavBytes":33554432,"seedReserved":42},
+"spectrum":{"window":"periodic Hann","binWidthHz":2.9296875,"windowsPerChannel":233,"omittedTailFrames":3072,"zeroPadded":false,"totalNonDcPower":4.6898958161334023E-4,"peaks":[{"bin":317,"frequencyHz":928.7109375,"fractionOfNonDcPower":0.43339364499652555},{"bin":632,"frequencyHz":1851.5625,"fractionOfNonDcPower":0.0011065408258530978},{"bin":341,"frequencyHz":999.0234375,"fractionOfNonDcPower":4.771936480891479E-4},{"bin":339,"frequencyHz":993.1640625,"fractionOfNonDcPower":2.4230581721253197E-4},{"bin":414,"frequencyHz":1212.890625,"fractionOfNonDcPower":6.838119914491092E-5}]},
+"osci":null,"osciStatus":"not implemented in 0.1.0"
+}

@@ -1,0 +1,11 @@
+minimumGridHz: 50
+maximumGridHz: 2000
+maxHarmonic: 16
+harmonicToleranceCents: 20
+beatMaxHz: 20
+lowDb: -40
+mediumDb: -20
+highDb: -6
+shuffleTrials: 199
+shuffleSeed: 97
+maxInfoBlocks: 10000

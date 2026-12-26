@@ -1,0 +1,2 @@
+PASS bol-frappe: legacy V0.3 identical, grid 160.838635 Hz, roughness 0.230745, entropy 1.712461, conditional 0.347867, 199 exact-seed shuffles
+PASS bol-continu: legacy V0.3 identical, grid 186.461213 Hz, roughness 0.216352, entropy 1.222474, conditional 0.897278, 199 exact-seed shuffles

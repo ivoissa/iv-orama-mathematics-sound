@@ -1,0 +1,5 @@
+# Sensitivity to an order-of-magnitude relaxation of the secondary-power guard.
+# NOT the default, not a validation and not to be selected after listening.
+harmonicityWeight: 0.5
+minimumCandidateCoverage: 0.8
+minimumSecondaryPower: 0.001
