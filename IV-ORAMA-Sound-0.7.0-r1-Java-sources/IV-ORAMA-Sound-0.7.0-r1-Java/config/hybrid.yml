@@ -1,0 +1,4 @@
+# Exploratory profile, NOT calibrated. Thresholds are engineering guards, not perceptual laws.
+harmonicityWeight: 0.5
+minimumCandidateCoverage: 0.8
+minimumSecondaryPower: 0.01

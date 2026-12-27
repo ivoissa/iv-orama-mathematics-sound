@@ -1,0 +1,2 @@
+PASS NumPy 2.3.5 Frappe: bins=[494, 73, 512, 546, 478], windows=174, power relative error=6.696e-15
+PASS NumPy 2.3.5 Continu: bins=[317, 632, 341, 339, 414], windows=233, power relative error=3.352e-15

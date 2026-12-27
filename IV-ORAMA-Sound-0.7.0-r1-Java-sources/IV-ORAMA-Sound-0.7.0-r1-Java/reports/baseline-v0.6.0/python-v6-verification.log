@@ -1,0 +1,7 @@
+PASS bol-frappe: coverage=0.957048907 secondary=0.244740546 gate=AVAILABLE composite=39.97569583982608
+PASS bol-frappe-sensitivity: coverage=0.957048907 secondary=0.244740546 gate=AVAILABLE composite=39.97569583982608
+PASS bol-frappe: unchanged all V0.5 fields except metadata, WAV SHA256 intact
+PASS bol-continu: coverage=0.987738299 secondary=0.005027363 gate=LOW_SECONDARY_POWER composite=None
+PASS bol-continu-sensitivity: coverage=0.987738299 secondary=0.005027363 gate=AVAILABLE composite=73.90458978718507
+PASS bol-continu: unchanged all V0.5 fields except metadata, WAV SHA256 intact
+PASS all hybrid arithmetic, coverage gates, sensitivity and leave-one-out endpoints

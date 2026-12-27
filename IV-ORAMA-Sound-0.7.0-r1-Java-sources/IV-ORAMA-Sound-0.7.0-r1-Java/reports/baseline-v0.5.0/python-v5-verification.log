@@ -1,0 +1,4 @@
+PASS bol-frappe: Higuchi=1.677828, ordinal=0.965718, recurrence=0.595305, 199 paired shuffles, logistic references and V0.4 unchanged
+PASS bol-frappe: 350 STFT windows, 134 active, 132 flux pairs, all active features
+PASS bol-continu: Higuchi=1.916656, ordinal=0.978535, recurrence=0.112313, 199 paired shuffles, logistic references and V0.4 unchanged
+PASS bol-continu: 467 STFT windows, 462 active, 458 flux pairs, all active features
