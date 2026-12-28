@@ -1,0 +1,5 @@
+PASS unchanged analysis bol-frappe except engineVersion
+PASS unchanged analysis bol-continu except engineVersion
+PASS full-file inverse overlap-add: exact PCM16 samples 1440000
+PASS mathematical synthesis: max PCM quantization error 1.5255428865053322e-05
+PASS reimport synthesized WAV; schema 6

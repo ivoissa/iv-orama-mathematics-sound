@@ -1,0 +1,9 @@
+bin=1 hz=2.9297 amplitude=0.000034874 phase=153.283°
+bin=2 hz=5.8594 amplitude=0.000030227 phase=134.900°
+bin=3 hz=8.7891 amplitude=0.000020991 phase=107.126°
+bin=4 hz=11.7188 amplitude=0.000015140 phase=88.914°
+bin=5 hz=14.6484 amplitude=0.000010939 phase=83.392°
+bin=7 hz=20.5078 amplitude=0.000006760 phase=47.683°
+bin=6 hz=17.5781 amplitude=0.000005504 phase=59.528°
+bin=12 hz=35.1563 amplitude=0.000005232 phase=70.509°
+Gain PCM=1.0
