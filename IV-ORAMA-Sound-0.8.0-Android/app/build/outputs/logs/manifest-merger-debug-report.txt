@@ -1,0 +1,53 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:1:1-12:12
+INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:1:1-12:12
+INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:1:1-12:12
+INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:1:1-12:12
+	package
+		INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:2:5-11:19
+INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:2:5-11:19
+	android:extractNativeLibs
+		INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:3:41-67
+	android:label
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:2:46-77
+	android:allowBackup
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:2:18-45
+	android:theme
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:3:9-40
+activity#com.ivorama.sound.android.MainActivity
+ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:4:9-10:20
+	android:exported
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:4:48-71
+	android:configChanges
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:5:13-106
+	android:name
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:4:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:6:13-9:29
+action#android.intent.action.MAIN
+ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:7:17-68
+	android:name
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:7:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:8:17-76
+	android:name
+		ADDED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml:8:27-74
+uses-sdk
+INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
+INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\src\main\AndroidManifest.xml
