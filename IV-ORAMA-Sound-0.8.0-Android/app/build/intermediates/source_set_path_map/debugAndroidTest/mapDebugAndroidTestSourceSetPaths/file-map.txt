@@ -1,4 +1,0 @@
-com.ivorama.sound.android.test.app-androidTest-0 C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\build\generated\res\resValues\androidTest\debug
-com.ivorama.sound.android.test.app-mergeDebugAndroidTestResources-1 C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.ivorama.sound.android.test.app-mergeDebugAndroidTestResources-2 C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.ivorama.sound.android.test.app-debugAndroidTest-3 C:\work\iv-orama-mathematics-sound\IV-ORAMA-Sound-0.8.0-Android\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
