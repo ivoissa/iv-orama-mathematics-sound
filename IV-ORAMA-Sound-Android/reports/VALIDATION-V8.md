@@ -1,4 +1,4 @@
-# IV-ORAMA Sound 0.8.0 — validation Java
+# IV-ORAMA Sound 0.8.0 — validation Android
 
 ## Résultats effectivement exécutés
 - 178 tests historiques d'analyse + 21 tests historiques du laboratoire + 19 nouveaux : **218/218**, zéro échec. Les deux éditions ont été compilées et leurs tests exécutés séparément par scripts/validate.sh.

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3c2027c5-095c-4978-a719-fc8e97cb71ad" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/CHANGELOG.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README-V0.7.md" beforeDir="false" afterPath="$PROJECT_DIR$/README-V0.7.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README-V0.8.md" beforeDir="false" afterPath="$PROJECT_DIR$/README-V0.8.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README-V0.9.md" beforeDir="false" afterPath="$PROJECT_DIR$/README-V0.9.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.txt" beforeDir="false" afterPath="$PROJECT_DIR$/README.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/DICTIONNAIRE.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/DICTIONNAIRE.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/NOTES-V0.15.1.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/NOTES-V0.15.1.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-acoustics/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-core/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-entropy/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-evaluation/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-experiment/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-experiment/src/main/java/com/ivorama/sound/experiment/ExperimentReport.java" beforeDir="false" afterPath="$PROJECT_DIR$/orama-sound-experiment/src/main/java/com/ivorama/sound/experiment/ExperimentReport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-harmony/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/orama-sound-lab/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/src/main/java/com/ivorama/sound/lab/BlindTrial.java" beforeDir="false" afterPath="$PROJECT_DIR$/orama-sound-lab/src/main/java/com/ivorama/sound/lab/BlindTrial.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/src/main/java/com/ivorama/sound/lab/DesktopAudioCli.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/src/main/java/com/ivorama/sound/lab/DesktopMp3Decoder.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/src/main/java/com/ivorama/sound/lab/ResearchCli.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/src/main/java/com/ivorama/sound/lab/ResearchSound.java" beforeDir="false" afterPath="$PROJECT_DIR$/orama-sound-lab/src/main/java/com/ivorama/sound/lab/ResearchSound.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/src/test/java/com/ivorama/sound/lab/ResearchTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-lab/src/test/java/com/ivorama/sound/lab/ResearchValidation.java" beforeDir="false" afterPath="$PROJECT_DIR$/orama-sound-lab/src/test/java/com/ivorama/sound/lab/ResearchValidation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-math/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-pattern/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-spectral/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/orama-sound-spectral/src/main/java/com/ivorama/sound/spectral/FourierFrame.java" beforeDir="false" afterPath="$PROJECT_DIR$/orama-sound-spectral/src/main/java/com/ivorama/sound/spectral/FourierFrame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/VALIDATION-R1.md" beforeDir="false" afterPath="$PROJECT_DIR$/reports/VALIDATION-R1.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/VALIDATION-V8.md" beforeDir="false" afterPath="$PROJECT_DIR$/reports/VALIDATION-V8.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/VALIDATION-V9.md" beforeDir="false" afterPath="$PROJECT_DIR$/reports/VALIDATION-V9.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/essai-r1.json" beforeDir="false" afterPath="$PROJECT_DIR$/reports/essai-r1.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/export-no-overwrite-r1.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/v15.1/validation-moteur.txt" beforeDir="false" afterPath="$PROJECT_DIR$/reports/v15.1/validation-moteur.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/v15/cli015.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/v15/formats015.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/v15/regression015.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/v15/verify015mp3.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/verify-v9-mp3.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/verify-v9-regression.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/verify_v15_formats.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/verify_v8_sound.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/verify_v8_sound.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/verify_v9_mp3.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[]" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ivoissa&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ivoissa/iv-orama-mathematics-sound.git&quot;,
+    &quot;accountId&quot;: &quot;ecffdc19-9fdc-4d23-8058-0063d2d83b0d&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3OCdZtMPEjxDsyF1roLZ0fnXVk3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Android App.app.executor&quot;: &quot;Run&quot;,
+    &quot;GradleDaemonJvmCriteriaMigrationNotification.isNotificationDisabled&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/work/iv-orama-mathematics-sound/IV-ORAMA-Sound-Android&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="app" type="AndroidRunConfigurationType" factoryName="Android App" activateToolWindowBeforeRun="false">
+      <module name="OramaSoundLab.app" />
+      <option name="ANDROID_RUN_CONFIGURATION_SCHEMA_VERSION" value="1" />
+      <option name="DEPLOY" value="true" />
+      <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
+      <option name="DEPLOY_AS_INSTANT" value="false" />
+      <option name="ARTIFACT_NAME" value="" />
+      <option name="PM_INSTALL_OPTIONS" value="" />
+      <option name="ALL_USERS" value="false" />
+      <option name="ALWAYS_INSTALL_WITH_PM" value="false" />
+      <option name="ALLOW_ASSUME_VERIFIED" value="false" />
+      <option name="CLEAR_APP_STORAGE" value="false" />
+      <option name="DYNAMIC_FEATURES_DISABLED_LIST" value="" />
+      <option name="ACTIVITY_EXTRA_FLAGS" value="" />
+      <option name="MODE" value="default_activity" />
+      <option name="RESTORE_ENABLED" value="false" />
+      <option name="RESTORE_FILE" value="" />
+      <option name="RESTORE_FRESH_INSTALL_ONLY" value="false" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="false" />
+      <option name="TARGET_SELECTION_MODE" value="DEVICE_AND_SNAPSHOT_COMBO_BOX" />
+      <option name="DEBUGGER_TYPE" value="Auto" />
+      <Auto>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+      </Auto>
+      <Hybrid>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+      </Hybrid>
+      <Java>
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+      </Java>
+      <Native>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+      </Native>
+      <Profilers>
+        <option name="ADVANCED_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_CONFIGURATION_NAME" value="Java/Kotlin Method Trace" />
+        <option name="STARTUP_NATIVE_MEMORY_PROFILING_ENABLED" value="false" />
+        <option name="NATIVE_MEMORY_SAMPLE_RATE_BYTES" value="2048" />
+      </Profilers>
+      <option name="DEEP_LINK" value="" />
+      <option name="ACTIVITY" value="" />
+      <option name="ACTIVITY_CLASS" value="" />
+      <option name="SEARCH_ACTIVITY_IN_GLOBAL_SCOPE" value="false" />
+      <option name="SKIP_ACTIVITY_VALIDATION" value="false" />
+      <method v="2">
+        <option name="Android.Gradle.BeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3c2027c5-095c-4978-a719-fc8e97cb71ad" name="Changes" comment="" />
+      <created>1798651542403</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798651542403</updated>
+    </task>
+    <servers />
+  </component>
+</project>

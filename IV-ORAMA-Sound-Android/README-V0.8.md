@@ -1,24 +1,18 @@
-# IV-ORAMA Sound 0.8.0 — moteur et laboratoire de synthèse
+# IV-ORAMA Sound Lab 0.8.0 — Android
+Laboratoire coloré d'analyse et de synthèse originale mathématique, sans réseau ni IA.
 
-## Nouveautés
-1. Atelier Fourier inversible : décomposer une fenêtre sur un canal, inspecter amplitude/phase/fréquence, éditer les bins, isoler une composante, reconstruire une fenêtre ou un canal entier.
-2. Synthèse additive déterministe : base Hz, phases, rapports, amplitudes, famille mathématique, décroissance exponentielle, attaque, relâchement, trémolo.
-3. Création/export WAV PCM16, analyse par le moteur historique et écoute A/B.
-4. Dans Android : boutons colorés, définitions mises en valeur, affichage spectral dB ou linéaire et forme d'onde réelle, export des paramètres de l'expérience.
+## Installation Android Studio
+Décompresser l'archive dans un dossier neuf, ouvrir sa racine contenant settings.gradle. SDK 35, minSdk 34 (Android 14), target 35, Java 17, AGP 8.7.3, Gradle 8.9 comme la 0.7.0-r1. Si nécessaire, depuis une installation Gradle 8.9 : gradle wrapper --gradle-version 8.9. Le wrapper JAR n'est pas livré ; il est possible de réutiliser les fichiers wrapper de ton précédent projet s'ils correspondent à Gradle 8.9. Ne pas écraser le nouveau app/build.gradle ni les nouvelles sources. Synchroniser puis Run sur l'émulateur / Fold 5.
+Le même moteur Java est embarqué dans les dix dossiers locaux ; aucune autre archive nécessaire. Deux WAV de référence inclus.
 
-## Exécuter le moteur Java (sans SDK Android)
-Prérequis JDK complet 17+ (JDK 21 recommandé) et Maven 3.9+ : mvn clean verify.
-Alternative hors ligne sous Windows : scripts\validate.cmd ; Linux/macOS : sh scripts/validate.sh.
-Ensuite, depuis la racine :
-```sh
-java -cp target/offline-classes com.ivorama.sound.lab.SoundLabCli synth son.wav HARMONIC 220 4 5 1 0 0.7 0 0
-java -cp target/offline-classes com.ivorama.sound.lab.SoundLabCli fft son.wav extrait.wav 0 0.30
-java -cp target/offline-classes com.ivorama.sound.lab.SoundLabCli isolate son.wav composante.wav 0 0.30 75
-java -cp target/offline-classes com.ivorama.sound.lab.SoundLabCli fft son.wav modifie.wav 0 0.30 75 0.5 90
-java -cp target/offline-classes com.ivorama.sound.lab.SoundLabCli full son.wav canal.wav 0 0.30 75 0.5 90
-```
-Syntaxe synth : sortie, famille, base Hz, durée s, nombre de composantes, pente d'amplitude, écart de phase degrés, lambda s⁻¹, trémolo Hz, profondeur 0–1. Les familles sont HARMONIC, PYTHAGOREAN, GOLDEN, FIBONACCI, PRIME ; paramètres libres via l'API MathematicalSynth.Parameters. Pour fft/full : entrée, sortie, canal (0 gauche, 1 droite), position relative 0–1, puis triplets optionnels bin/gain/phase relative degrés. La position ne concerne que l'inspection locale pour full ; la reconstruction full porte sur le canal entier. isolate accepte un seul bin après la position. Le bin 75 est un simple exemple à modifier selon les pics affichés. Les chemins de sortie ne doivent pas préexister.
-Pour analyser un son : scripts\analyze.cmd son.wav rapport.json (Windows) ou sh scripts/analyze.sh son.wav rapport.json.
+## Tester
+1. Charger les deux bols préexistants : lecture, mesures, graphiques en dB ou linéaire, autres modèles, A/B et export historique.
+2. Bouton « Créer un son mathématique » : choisir la fréquence, durée, enveloppe, trémolo et une famille. Cliquer « Appliquer le modèle aux composantes » pour mettre à jour les lignes, ou éditer manuellement ratio ; amplitude ; phase. « Générer » calcule un WAV. Écouter, exporter le WAV/paramètres, ou analyser dans Son 1 ou 2.
+3. Sur un son chargé, ouvrir « Atelier Fourier ». Choisir position/canal ; décomposer. Choisir le pic ou saisir un bin (1–8191), régler gain et phase puis « Appliquer ». Isoler un bin, restituer la fenêtre originale ou modifiée, ou reconstruire le canal entier. Les auditions locales sont répétées et normalisées, les WAV bruts ne le sont pas (gain de protection si surcharge). Le canal entier est mono, le canal choisi est explicite.
+4. Tester le preset de bol amorti et un preset nombre d'or contre harmoniques entières : mêmes fréquence/durée, écouter sans supposer de résultat esthétique. Le son créé peut être comparé à un autre son par A/B.
+5. Exporter le WAV et les paramètres ; les fichiers temporaires restent privés jusqu'à l'export. Retour au laboratoire ou analyse dans les slots. La source importée reste intacte.
 
-Documentation des formules : [Fourier et synthèse](docs/models/fourier-synthese/README.md).
-[Guide des indicateurs](docs/GUIDE-INDICATEURS.md) · [Protocole d'écoute](docs/PROTOCOLE-ECOUTE.md) · [Historique 0.7](README-V0.7.md).
+Les réglages et résultats de l'atelier non exportés ne sont pas persistants après fermeture de l'activité. Le moteur ne synthétise ni mélodie existante ni voix ; il crée des sons à partir de formules. Le modèle de bol est expérimental.
+[Documentation mathématique](docs/models/fourier-synthese/README.md) · [Guide des indicateurs](docs/GUIDE-INDICATEURS.md) · [Historique 0.7](README-V0.7.md).
+
+Validation : lire reports/VALIDATION-V8.md. Le SDK Android/Gradle ne sont pas disponibles ici ; aucun APK ni test sur appareil n'est revendiqué pour cette nouvelle version.
