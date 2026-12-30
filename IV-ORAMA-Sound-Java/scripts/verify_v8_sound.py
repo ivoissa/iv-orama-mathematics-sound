@@ -34,7 +34,7 @@ def verify(temp):
         analyze(wav,path)
         a=json.loads((ROOT/"reports"/(old+".json")).read_text())
         b=json.loads(path.read_text())
-        assert a.pop("engineVersion")=="0.7.0" and b.pop("engineVersion")=="0.15.0-candidate"
+        assert a.pop("engineVersion")=="0.7.0" and b.pop("engineVersion")=="0.15.1-candidate"
         assert a==b, old
         print("PASS unchanged analysis",old,"except engineVersion")
     r,x=pcm(frappe);s,y=pcm(temp/"reconstructed.wav")

@@ -46,6 +46,22 @@ public final class ResearchSound {
             for(int k=0;k<db[t].length;k++){double amplitude=Math.hypot(re[k],im[k])/gain*(k==0||k==fft/2?1:2);db[t][k]=20*Math.log10(Math.max(1e-8,amplitude));}}
         return new Spectrogram(db,fft,hop,rate);
     }
+    /** Peak-preserving grouped STFT for bounded 3-D rendering. Each cell is max dBFS, not a mean. */
+    public record EvolutionGrid(double[][] db,double[] seconds,double[] hz,double endSeconds,double endHz){}
+    public static EvolutionGrid evolutionGrid(Spectrogram spectrogram,double limitHz,int maxRows,int maxColumns){
+        require(finite(limitHz)&&limitHz>0&&maxRows>=2&&maxRows<=240&&maxColumns>=2&&maxColumns<=512,"Grille invalide");
+        double[][] source=spectrogram.db();int frames=source.length,bins=Math.min(source[0].length,1+(int)Math.floor(Math.min(limitHz,spectrogram.rate()/2.0)*spectrogram.fft()/spectrogram.rate()));
+        int rows=Math.min(frames,maxRows),cols=Math.min(bins,maxColumns);
+        double[][] cells=new double[rows][cols];double[] time=new double[rows],hz=new double[cols];
+        for(int t=0;t<rows;t++){
+            int t0=t*frames/rows,t1=(t+1)*frames/rows;time[t]=(t0+t1-1)*.5*spectrogram.hop()/spectrogram.rate();
+            for(int k=0;k<cols;k++){int k0=k*bins/cols,k1=(k+1)*bins/cols;double v=-160;
+                for(int a=t0;a<t1;a++)for(int b=k0;b<k1;b++)v=Math.max(v,source[a][b]);cells[t][k]=v;
+                hz[k]=(k0+k1-1)*.5*spectrogram.rate()/spectrogram.fft();
+            }
+        }
+        return new EvolutionGrid(cells,time,hz,(frames-1)*spectrogram.hop()/(double)spectrogram.rate(),(bins-1)*spectrogram.rate()/(double)spectrogram.fft());
+    }
     /** x''+2 gamma x'+omega^2 x=0, x(0)=x0 and x'(0)=v0. */
     public static double displacement(double hz,double gamma,double t,double x0,double v0){
         require(finite(hz)&&hz>0&&hz<=24000&&finite(gamma)&&gamma>=0&&gamma<=100000&&finite(t)&&t>=0&&finite(x0)&&finite(v0),"Oscillateur invalide");
@@ -161,6 +177,8 @@ public final class ResearchSound {
         public int[] nearest(double hz){require(finite(hz)&&hz>0,"Fréquence invalide");double err=Double.POSITIVE_INFINITY;int[] out={1,1};for(int m=1;m<=20;m++)for(int n=1;n<=20;n++){double e=Math.abs(frequency(m,n)-hz);if(e<err){err=e;out=new int[]{m,n};}}return out;}
         public double shape(int m,int n,double x,double y){frequency(m,n);require(x>=0&&x<=1&&y>=0&&y<=1,"Coordonnées normalisées");return Math.sin(Math.PI*m*x)*Math.sin(Math.PI*n*y);}
     }
+    /** A swapped diagonal mode is the same basis vector, not an independent mode. */
+    public static double visualizationMix(int m,int n,double mix){require(m>=1&&m<=64&&n>=1&&n<=64&&finite(mix)&&Math.abs(mix)<=1,"Mode ou mélange invalide");return m==n?0:mix;}
     public static double surface(Plate p,int m,int n,double x,double y,double mix){
         require(finite(mix)&&Math.abs(mix)<=1,"Mélange invalide");
         require(mix==0||Math.abs(p.lx()-p.ly())<1e-12,"Superposition dégénérée réservée à la plaque carrée");

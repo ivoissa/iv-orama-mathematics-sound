@@ -1,4 +1,4 @@
-# Validation IV-ORAMA Sound 0.9.0 — Android
+# Validation IV-ORAMA Sound 0.9.0 — Java
 
 - 178 tests historiques d'analyse + 47 tests laboratoire (40 antérieurs, 7 nouveaux) = **225/225**, zéro échec. Compilation et tests Java hors ligne exécutés séparément dans les deux éditions.
 - 6 tests indépendants sur le vrai décodeur FFmpeg : MP3 décodé identique au PCM obtenu directement via FFmpeg, SHA-256 du MP3 inchangé, WAV direct inchangé, MP3 réel de 63 s limité explicitement à 60 s, fichier invalide refusé, sortie préexistante protégée, FLAC déguisé en MP3 refusé.

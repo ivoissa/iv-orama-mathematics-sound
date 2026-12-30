@@ -34,7 +34,7 @@ public record ExperimentReport(String source,String sha256,int sampleRate,int ch
     public String toJson(){
         String peaks=spectrum.peaks().stream().map(p->"{\"bin\":"+p.bin()+",\"frequencyHz\":"+p.frequencyHz()+",\"fractionOfNonDcPower\":"+p.fractionOfNonDcPower()+"}").collect(Collectors.joining(","));
         return "{\n"+
-            "\"schemaVersion\":6,\"engineVersion\":\"0.15.0-candidate\",\"source\":"+quote(source)+",\"sha256\":"+quote(sha256)+",\n"+
+            "\"schemaVersion\":6,\"engineVersion\":\"0.15.1-candidate\",\"source\":"+quote(source)+",\"sha256\":"+quote(sha256)+",\n"+
             "\"sampleRateHz\":"+sampleRate+",\"channels\":"+channels+",\"frames\":"+frames+",\"durationSeconds\":"+durationSeconds+",\n"+
             "\"peakDbfs\":"+number(peakDbfs)+",\"rmsDbfs\":"+number(rmsDbfs)+",\"fullScaleSampleCount\":"+fullScaleSampleCount+",\n"+
             "\"config\":{\"fftSize\":"+config.fftSize()+",\"hopSize\":"+config.hopSize()+",\"peakCount\":"+config.peakCount()+",\"maxWavBytes\":"+config.maxWavBytes()+",\"seedReserved\":"+config.seed()+"},\n"+

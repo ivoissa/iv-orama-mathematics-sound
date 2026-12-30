@@ -1,4 +1,4 @@
-# IV-ORAMA Sound 0.7.0-r1 — distribution Android
+# IV-ORAMA Sound 0.7.0-r1 — distribution Java
 
 Révision de portabilité et de conditionnement de la version 0.7.0. Aucun nouveau modèle mathématique. Les deux éditions contiennent exactement les mêmes 64 fichiers Java des dix modules (sources et tests), vérifiés SHA-256 ; voir MOTEUR-SHA256-R1.txt.
 

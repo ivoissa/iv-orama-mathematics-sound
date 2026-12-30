@@ -1,0 +1,6 @@
+PASS real MP3 decode, exact PCM vs direct FFmpeg, original SHA preserved
+PASS WAV path byte-identical
+PASS actual 63-second MP3 truncated explicitly to 60 decoded seconds
+PASS invalid MP3 rejected
+PASS existing report protected
+PASS FLAC with .mp3 suffix recognized by content

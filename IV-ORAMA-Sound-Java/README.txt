@@ -1,4 +1,7 @@
-# IV-ORAMA Sound Lab — 0.15.0 candidat
+# IV-ORAMA Sound Lab — 0.15.1 candidat
+
+**Correctif 0.15.1 :** voir [notes de version et recette supplémentaire](docs/NOTES-V0.15.1.md) et [dictionnaire (173 termes)](docs/DICTIONNAIRE.md). Dans Android : dictionnaire consultable, visualisation de la décomposition et fusion Fourier, relief 3D statique et animation facultative, plus cascade 3D du spectre réel en fonction du temps. Les textes de la 0.15.0 sont conservés ci-dessous.
+
 ## Comprendre, mesurer, générer et visualiser le son
 
 IV-ORAMA Sound est un laboratoire de recherche acoustique et musicale déterministe en Java 17. Il vise à explorer les relations entre des propriétés mathématiques et physiques du signal et l'appréciation humaine. Il ne s'agit pas d'un générateur IA apprenant des chansons, ni d'un appareil de mesure de pression acoustique. Les résultats perceptifs ne sont pas déductibles d'un seul indice.

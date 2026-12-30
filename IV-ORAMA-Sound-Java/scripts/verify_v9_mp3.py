@@ -17,7 +17,7 @@ with tempfile.TemporaryDirectory(prefix="orama-v9-") as directory:
     digest=sha(mp3);r=d/"mp3.json";decoded=d/"decoded.wav"
     run(CLI+[mp3,r,decoded])
     a=json.loads(r.read_text())
-    assert a["engineVersion"]=="0.15.0-candidate"
+    assert a["engineVersion"]=="0.15.1-candidate"
     assert a["inputAudio"]["originalSha256"]==digest==sha(mp3)
     assert a["sha256"]==sha(decoded) and not a["inputAudio"]["truncatedToFirst60DecodedSeconds"]
     assert a["sampleRateHz"]==44100 and a["channels"]==1 and abs(a["durationSeconds"]-2)<.05

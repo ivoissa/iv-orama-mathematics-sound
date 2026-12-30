@@ -51,7 +51,7 @@ public final class BlindTrial {
         var rep=clip(side).report();var p=rep.hybrid().result().profile();
         String order=String.join("|",playbackOrder.stream().map(Enum::name).collect(java.util.stream.Collectors.toList()));
         return String.join(",","ORAMA_AB_V1",id,timestamp,side.name(),rep.sha256(),Double.toString(rep.durationSeconds()),value(rep.rmsDbfs()),"true","0.5",order,
-            value(r.pleasantness()),value(r.harmony()),value(r.smoothness()),value(r.temporalCoherence()),value(r.technicalQuality()),pref.name(),"0.15.0-candidate",
+            value(r.pleasantness()),value(r.harmony()),value(r.smoothness()),value(r.temporalCoherence()),value(r.technicalQuality()),pref.name(),"0.15.1-candidate",
             Integer.toString(rep.config().fftSize()),Integer.toString(rep.config().hopSize()),Long.toString(rep.config().maxWavBytes()),Double.toString(p.harmonicityWeight()),Double.toString(p.minimumCandidateCoverage()),Double.toString(p.minimumSecondaryPower()),
             clip(side).inputAudio()==null?"WAV":clip(side).inputAudio().format(),
             clip(side).inputAudio()==null?rep.sha256():clip(side).inputAudio().originalSha256(),

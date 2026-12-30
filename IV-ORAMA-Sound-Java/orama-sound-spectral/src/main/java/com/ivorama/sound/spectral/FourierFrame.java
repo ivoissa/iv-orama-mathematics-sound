@@ -37,6 +37,14 @@ public final class FourierFrame {
         list.sort(Comparator.comparingDouble(Component::amplitude).reversed().thenComparingInt(Component::bin));
         return List.copyOf(list.subList(0,Math.min(limit,list.size())));
     }
+    /** Exact real contribution of one interior coefficient, using the same edit as inverse FFT. */
+    public double[] componentWave(int bin,Edit edit){
+        checkInterior(bin);Objects.requireNonNull(edit);
+        Component q=component(bin);double[] result=new double[originalLength];
+        double phase=q.phaseRadians()+StrictMath.toRadians(edit.phaseDegrees());
+        for(int i=0;i<result.length;i++)result[i]=q.amplitude()*edit.gain()*StrictMath.cos(2*StrictMath.PI*bin*i/size()+phase);
+        return result;
+    }
     /** Preserve conjugate symmetry. DC/Nyquist remain unchanged; a single bin can be isolated. */
     public double[] reconstruct(Map<Integer,Edit> edits,Integer isolate){
         Objects.requireNonNull(edits);

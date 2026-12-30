@@ -79,3 +79,10 @@
 - Noyau ResearchSound : STFT, oscillateurs, RK4, modes, FM, convolution/écho, optimisation, estimations musicales, marche et motif récursif, plaque théorique.
 - Import par codec réel MP3/FLAC/AAC/Vorbis/Opus ; Android vues laboratoire physique et spectrogramme.
 - Voir README et rapport de validation pour les limites.
+
+## 0.15.1-candidate
+- Dictionnaire 173 entrées et recherche Android.
+- Spectre local, courbes par bin, somme partielle et fusion complète.
+- Relief 3D statique, animation facultative, mélange diagonal neutralisé pour la visualisation.
+- Résultat d’optimisation remplacé au lieu d’être empilé.
+- Vue 3D temps–fréquence–niveau, avec parcours et suivi de lecture.

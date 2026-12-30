@@ -60,6 +60,32 @@ public final class ResearchValidation {
         check("15-plaque mode le plus proche",near(plate.frequency(plate.nearest(plate.frequency(2,3))[0],plate.nearest(plate.frequency(2,3))[1]),plate.frequency(2,3),1e-9));
         check("15-plaque antisymétrie",near(ResearchSound.surface(plate,2,3,.2,.4,-1),-ResearchSound.surface(plate,2,3,.4,.2,-1),1e-12));
         try{ResearchSound.fm(r,1,11000,1000,8);throw new AssertionError("FM invalide acceptée");}catch(IllegalArgumentException e){check("12-Nyquist limite",true);}
+        var frame=new com.ivorama.sound.spectral.FourierFrame(tone(r,375,2048),r,2048);
+        var edit=new com.ivorama.sound.spectral.FourierFrame.Edit(.7,37);
+        double[] visual=frame.componentWave(32,edit),inverse=frame.reconstruct(java.util.Map.of(32,edit),32);
+        double error=0;for(int i=0;i<visual.length;i++)error=Math.max(error,Math.abs(visual[i]-inverse[i]));
+        check("15.1-composante graphique = IFFT isolée",error<1e-10);
+        check("15.1-composante gain zéro",ResearchSound.measure(frame.componentWave(32,new com.ivorama.sound.spectral.FourierFrame.Edit(0,0)),r).peak()==0);
+        check("15.1-reconstruction complète sinus",near(ResearchSound.measure(frame.reconstruct(java.util.Map.of(),null),r).rms(),.5/Math.sqrt(2),1e-10));
+        double[] mixed=new double[2048];for(int i=0;i<mixed.length;i++)mixed[i]=.3*Math.cos(2*Math.PI*16*i/2048+.4)+.2*Math.cos(2*Math.PI*32*i/2048-.3)+.1*Math.cos(2*Math.PI*64*i/2048);
+        var mf=new com.ivorama.sound.spectral.FourierFrame(mixed,r,2048);double[] sum=new double[mixed.length];
+        for(int k:new int[]{16,32,64}){double[] wave=mf.componentWave(k,new com.ivorama.sound.spectral.FourierFrame.Edit(1,0));for(int i=0;i<sum.length;i++)sum[i]+=wave[i];}
+        error=0;for(int i=0;i<sum.length;i++)error=Math.max(error,Math.abs(sum[i]-mixed[i]));
+        check("15.1-fusion trois sinusoïdes",error<1e-10);
+        check("15.1-mode diagonal mélange neutre",ResearchSound.visualizationMix(8,8,-.54)==0);
+        check("15.1-mode distinct mélange conservé",ResearchSound.visualizationMix(3,8,-.54)==-.54);
+        check("15.1-fréquence capture",near(plate.frequency(8,8),3453.63,.02));
+        var grid=ResearchSound.evolutionGrid(s,2000,40,80);
+        check("15.1-grille 3D bornée",grid.db().length<=40&&grid.db()[0].length<=80&&grid.endHz()<=2000);
+        double maxGrid=-160;int maxBin=0;for(int k=0;k<grid.db()[0].length;k++)if(grid.db()[0][k]>maxGrid){maxGrid=grid.db()[0][k];maxBin=k;}
+        check("15.1-grille 3D pic conservé",near(maxGrid,20*Math.log10(.5),1e-8)&&near(grid.hz()[maxBin],375,30));
+        double[] change=new double[r*2];for(int i=0;i<change.length;i++)change[i]=.5*Math.sin(2*Math.PI*(i<r?375:750)*i/r);
+        var moving=ResearchSound.evolutionGrid(ResearchSound.spectrogram(change,r,2048),2000,60,100);
+        int startBin=0,endBin=0;double[] first=moving.db()[1],last=moving.db()[moving.db().length-2];
+        for(int k=0;k<first.length;k++){if(first[k]>first[startBin])startBin=k;if(last[k]>last[endBin])endBin=k;}
+        check("15.1-grille 3D évolution réelle 375 vers 750 Hz",near(moving.hz()[startBin],375,30)&&near(moving.hz()[endBin],750,30));
+        var quiet=ResearchSound.evolutionGrid(ResearchSound.spectrogram(new double[r],r,2048),2000,40,80);
+        check("15.1-grille 3D silence",quiet.db()[0][0]==-160);
         System.out.println("Research validation: "+count+" passed");
     }
 }
