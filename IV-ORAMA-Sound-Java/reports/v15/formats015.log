@@ -1,0 +1,4 @@
+PASS actual FLAC: content routing, PCM exact vs FFmpeg, original SHA-256
+PASS actual AAC: content routing, PCM exact vs FFmpeg, original SHA-256
+PASS actual VORBIS: content routing, PCM exact vs FFmpeg, original SHA-256
+PASS actual OPUS: content routing, PCM exact vs FFmpeg, original SHA-256

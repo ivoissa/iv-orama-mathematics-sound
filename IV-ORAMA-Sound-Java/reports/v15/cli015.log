@@ -1,0 +1,8 @@
+Measures[rms=0.08777753291466096, peak=0.124969482421875, mean=-7.95422335600907E-5, zeroCrossingsPerSecond=499.0]
+Pitch[hz=250.5681818181818, note=Si3, confidence=0.9979488093730815]
+Tonality[chord=Indéterminé, key=Indéterminée, chordMargin=0.0, keyMargin=0.0]
+Tempo[bpm=0.0, confidence=0.0]
+Block[seconds=0.0, measures=Measures[rms=0.0871818282348087, peak=0.124969482421875, mean=-1.5908585113732994E-4, zeroCrossingsPerSecond=498.0]]
+Block[seconds=0.5, measures=Measures[rms=0.08836922198823009, peak=0.124969482421875, mean=1.3840171485260771E-9, zeroCrossingsPerSecond=500.0]]
+STFT: 84 x 1025 hop=512
+Gain PCM=1.0 Measures[rms=0.07217797412421742, peak=0.5, mean=2.7022770099011743E-6, zeroCrossingsPerSecond=880.0]

@@ -1,0 +1,286 @@
+WARNING: ct.sym absent; Java 17 syntax/bytecode target only, Java 17 API linkage not verified.
+Compiled module core
+Compiled module math
+Compiled module acoustics
+Compiled module spectral
+Compiled module harmony
+Compiled module pattern
+Compiled module entropy
+Compiled module evaluation
+Compiled module experiment
+Compiled module lab
+Offline compilation successful: Java 17 bytecode target, 10 separate modules
+PASS oscillation.period
+PASS oscillation.angular-frequency
+PASS oscillation.phase-wrap
+PASS oscillation.phase-increment
+PASS oscillation.invalid
+PASS oscillation.nyquist
+PASS ratio.octave
+PASS ratio.fifth
+PASS ratio.tempered
+PASS ratio.cent-deviation
+PASS ratio.invalid
+PASS harmonics.amplitudes
+PASS harmonics.reject-aliasing
+PASS harmonics.invalid
+PASS envelope.known-decay
+PASS envelope.zero-rate
+PASS envelope.estimate
+PASS envelope.invalid
+PASS consonance.exact-fifth
+PASS consonance.bounds-grid
+PASS consonance.invalid
+PASS fft.impulse
+PASS fft.complex-vs-direct-dft
+PASS fft.invalid
+PASS spectrum.silence
+PASS spectrum.short-frame
+PASS spectrum.channels-validated
+PASS config.defaults
+PASS config.invalid
+PASS wav.metadata
+PASS wav.limit
+PASS wav.truncated
+PASS fixture.struck
+PASS fixture.continuous
+PASS fixture.determinism
+PASS report.missing-osci
+PASS v2.config.defaults
+PASS v2.config.reject-invalid
+PASS v2.refine.parabola
+PASS v2.refine.separation
+PASS v2.refine.threshold
+PASS v2.refine.silence
+PASS v2.refine.invalid
+PASS v2.detailed.defensive-copy
+PASS v2.temporal.rms
+PASS v2.temporal.silence
+PASS v2.temporal.decay-known
+PASS v2.temporal.constant-rejected
+PASS v2.temporal.too-short
+PASS v2.temporal.invalid
+PASS v2.resolution.silence
+PASS v2.relations.octave-fold
+PASS v2.relations.invalid
+PASS v2.fixture.base-regression
+PASS v2.fixture.continuous-resolution
+PASS v2.report.schema
+PASS v3.config.defaults
+PASS v3.config.budget
+PASS v3.fibonacci.initial
+PASS v3.fibonacci.exact-large
+PASS v3.fibonacci.recurrence
+PASS v3.fibonacci.references
+PASS v3.fibonacci.invalid
+PASS v3.phi.identity
+PASS v3.phi.section
+PASS v3.phi.distance
+PASS v3.primes.known
+PASS v3.primes.count
+PASS v3.primes.primality
+PASS v3.primes.ratios
+PASS v3.primes.invalid
+PASS v3.zeta.zeta2
+PASS v3.zeta.zeta4
+PASS v3.zeta.invalid
+PASS v3.symmetry.mirror
+PASS v3.symmetry.scale
+PASS v3.symmetry.no-energy
+PASS v3.symmetry.invalid
+PASS v3.symmetry.constant
+PASS v3.symmetry.controls
+PASS v3.symmetry.budget
+PASS v3.ratio.exact-phi
+PASS v3.ratio.phi-target-control
+PASS v3.ratio.deterministic
+PASS v3.ratio.insufficient
+PASS v3.ratio.invalid
+PASS v3.fixture.pattern
+PASS v3.report.schema
+PASS v4.config.defaults
+PASS v4.config.invalid
+PASS v4.partial.invalid-power
+PASS v4.harmonicity.grid
+PASS v4.harmonicity.insufficient
+PASS v4.harmonicity.no-grid
+PASS v4.harmonicity.overlap-invalid
+PASS v4.harmonicity.secondary-coverage
+PASS v4.roughness.unison
+PASS v4.roughness.maximum
+PASS v4.roughness.symmetry
+PASS v4.roughness.far
+PASS v4.roughness.bounds
+PASS v4.roughness.insufficient
+PASS v4.beating.candidates
+PASS v4.beating.resolution
+PASS v4.balance.centroid
+PASS v4.entropy.uniform
+PASS v4.entropy.constant
+PASS v4.entropy.known
+PASS v4.entropy.empty
+PASS v4.entropy.invalid
+PASS v4.graph.directed
+PASS v4.graph.cycle
+PASS v4.graph.defensive
+PASS v4.markov.alternating
+PASS v4.markov.row-weights
+PASS v4.markov.no-transition
+PASS v4.info.states
+PASS v4.info.silence
+PASS v4.info.constant
+PASS v4.info.order-control
+PASS v4.info.determinism
+PASS v4.fixture.perception-info
+PASS v4.schema
+PASS v5.config.defaults
+PASS v5.config.invalid
+PASS v5.higuchi.linear
+PASS v5.higuchi.scale-invariance
+PASS v5.higuchi.constant
+PASS v5.higuchi.short
+PASS v5.higuchi.invalid
+PASS v5.ordinal.monotone
+PASS v5.ordinal.alternating
+PASS v5.ordinal.ties
+PASS v5.ordinal.all-tied
+PASS v5.ordinal.bounds
+PASS v5.recurrence.periodic
+PASS v5.recurrence.constant
+PASS v5.recurrence.theiler
+PASS v5.recurrence.no-pairs
+PASS v5.logistic.stable
+PASS v5.logistic.chaotic-reference
+PASS v5.logistic.zero-derivative
+PASS v5.logistic.invalid
+PASS v5.dynamics.reproducible
+PASS v5.dynamics.budget
+PASS v5.frame.centroid
+PASS v5.frame.silence
+PASS v5.frame.flux
+PASS v5.frame.flux-invalid
+PASS v5.stft.silence
+PASS v5.stft.short
+PASS v5.stft.invalid
+PASS v5.fixture.dynamics
+PASS v5.schema
+PASS v6.profile.defaults
+PASS v6.profile.invalid-weight
+PASS v6.profile.invalid-gates
+PASS v6.input.invalid
+PASS v6.score.hand-calculated
+PASS v6.score.unequal-weights
+PASS v6.score.extremes
+PASS v6.score.ablation
+PASS v6.score.low-coverage
+PASS v6.score.low-secondary
+PASS v6.score.boundary
+PASS v6.score.missing
+PASS v6.score.silence
+PASS v6.score.padded
+PASS v6.compare.dominance
+PASS v6.compare.crossing
+PASS v6.compare.identical
+PASS v6.compare.incomplete
+PASS v6.compare.profile-mismatch
+PASS v6.fixture.frapped
+PASS v6.fixture.continu
+PASS v6.fixture.sensitivity
+PASS v6.report.schema
+PASS v6.config.strict
+RESULT pass=178 fail=0 total=178
+PASS lab.wav.import-exact-bytes
+PASS lab.wav.actual-analysis
+PASS lab.wav.distinct-hashes
+PASS lab.wav.invalid-no-leak
+PASS lab.wav.null-source
+PASS lab.wav.size-budget
+PASS lab.wav.cancel-cleanup
+PASS lab.blind.same-hash-refused
+PASS lab.blind.random-mapping
+PASS lab.blind.no-reveal
+PASS lab.blind.no-vote-before-listening
+PASS lab.blind.one-side-not-enough
+PASS lab.blind.both-sides
+PASS lab.blind.rating-boundaries
+PASS lab.blind.save-and-reveal
+PASS lab.blind.no-double-vote
+PASS lab.blind.failed-save-not-revealed
+PASS lab.controls.same-default
+PASS lab.controls.weight-not-sound
+PASS lab.controls.missing-stays-missing
+PASS lab.controls.invalid-range
+PASS mp3.pcm-stereo-endianness
+PASS mp3.pcm-duration-cap
+PASS mp3.pcm-invalid
+PASS mp3.routing-wave-pass-through
+PASS mp3.routing-content-provenance
+PASS mp3.failed-decode-cleanup
+PASS mp3.cancel-cleanup
+PASS fourier.roundtrip
+PASS fourier.padding
+PASS fourier.dc-nyquist
+PASS fourier.amplitude-phase
+PASS fourier.isolate
+PASS fourier.full-overlap-add
+PASS fourier.full-short
+PASS fourier.full-zero
+PASS fourier.invalid
+PASS synth.families
+PASS synth.deterministic
+PASS synth.exponential
+PASS synth.silence
+PASS synth.nyquist
+PASS synth.attack-release-tremolo
+PASS wav.pcm-exact
+PASS wav.overload
+PASS wav.preview
+PASS wav.real-frame
+LAB RESULT pass=47 fail=0 total=47
+PASS 10-RMS analytique
+PASS 10-peak
+PASS 10-moyenne
+PASS 10-blocs
+PASS 10-STFT fréquence
+PASS 10-STFT amplitude
+PASS 10-STFT silence
+PASS 10-STFT bornée
+PASS 10-extrait
+PASS 11-x0 gamma=0.0
+PASS 11-v0 gamma=0.0
+PASS 11-x0 gamma=2.0
+PASS 11-v0 gamma=2.0
+PASS 11-x0 gamma=628.3185307179587
+PASS 11-v0 gamma=628.3185307179587
+PASS 11-x0 gamma=1000.0
+PASS 11-v0 gamma=1000.0
+PASS 11-oscillation non amortie
+PASS 11-amortissement
+PASS 11-modal
+PASS 12-force réponse non nulle
+PASS 12-force zéro
+PASS 12-force régime permanent
+PASS 12-FM index nul
+PASS 12-convolution analytique
+PASS 12-écho retard
+PASS 13-fit amélioration
+PASS 13-fit déterministe
+PASS 14-note La4
+PASS 14-note silence
+PASS 14-accord Do majeur
+PASS 14-tonalité indéterminée sur silence
+PASS 14-tempo 120 BPM
+PASS 14-tempo silence
+PASS 14-Markov seed
+PASS 14-Markov autre seed
+PASS 15-fractale longueur
+PASS 15-fractale déterminisme
+PASS 15-plaque dégénérescence
+PASS 15-plaque bord
+PASS 15-plaque noeud
+PASS 15-plaque antinœud
+PASS 15-plaque fréquence proportionnelle épaisseur
+PASS 15-plaque mode le plus proche
+PASS 15-plaque antisymétrie
+PASS 12-Nyquist limite
+Research validation: 46 passed
